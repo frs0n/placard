@@ -119,3 +119,5 @@
 "Unable to prepare the App Group cache. It must be empty and writable." = "无法准备 App Group 缓存目录。该目录必须为空且可写。";
 
 "iOS/iPadOS 26.0 or later" = "iOS/iPadOS 26.0 或更高版本";
+
+"The depth effect could not be prepared, so the wallpaper was not installed." = "无法准备景深效果，壁纸未安装。";

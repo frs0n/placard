@@ -8,6 +8,7 @@ Browse, create, install, and manage PosterBoard wallpapers on iOS.
 
 - Browse community wallpapers and import `.tendies` packages
 - Create video wallpapers from clips up to 12 seconds
+- Repair imported packages so the Lock Screen depth effect keeps working
 - View and delete installed wallpapers
 - English and Simplified Chinese
 
