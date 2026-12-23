@@ -119,3 +119,5 @@
 "Unable to prepare the App Group cache. It must be empty and writable." = "Unable to prepare the App Group cache. It must be empty and writable.";
 
 "iOS/iPadOS 26.0 or later" = "iOS/iPadOS 26.0 or later";
+
+"The depth effect could not be prepared, so the wallpaper was not installed." = "The depth effect could not be prepared, so the wallpaper was not installed.";
